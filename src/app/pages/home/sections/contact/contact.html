@@ -1,0 +1,140 @@
+<section class="h-screen bg-gray-50 p-10 flex items-center w-full">
+
+    <div class="grid grid-cols-2  h-full w-full ">
+
+        <!-- LEFT -->
+        <div class=" rounded-2xl p-8 flex flex-col ">
+
+            <!-- TEXTO SUPERIOR -->
+            <div class="  pl-20">
+
+                <h3 class="text-2xl font-semibold leading-tight">
+                    Lorem
+                </h3>
+
+                <p class="text-gray-600 text-sm mt-3 max-w-sm">
+                    Lorem ipsum dolor sit amet consectetur adipiscing elit.
+                    Lorem ipsum dolor sit amet.
+                </p>
+
+            </div>
+
+            <!-- ZONA CENTRADA -->
+            <div class="flex flex-col px-20 py-10 flex-1 w-full ">
+
+                <!-- botones -->
+                <div class="relative bg-white rounded-full shadow p-1 flex mb-6 w-full">
+
+                    <!-- slider -->
+                    <div
+                    class="absolute top-1 bottom-1 bg-sky-400 rounded-full transition-all duration-300"
+                    [style.width.%]="33.333"
+                    [style.left.%]="sliderPosition">
+                    </div>
+                    
+                    <button
+                    (click)="setTab('one')"
+                    class="flex-1 py-2 rounded-full z-10 text-center"
+                    [ngClass]="tab === 'one' ? 'text-white' : 'text-gray-700'">
+                    Lorem 1
+                    </button>
+                    
+                    <button
+                    (click)="setTab('two')"
+                    class="flex-1 py-2 rounded-full z-10 text-center"
+                    [ngClass]="tab === 'two' ? 'text-white' : 'text-gray-700'">
+                    Lorem 2
+                    </button>
+                    
+                    <button
+                    (click)="setTab('three')"
+                    class="flex-1 py-2 rounded-full z-10 text-center"
+                    [ngClass]="tab === 'three' ? 'text-white' : 'text-gray-700'">
+                    Lorem 3
+                    </button>
+                    
+                    </div>
+
+                <!-- cuadro -->
+                <div class="bg-gray-50  p-8  w-full min-h-[220px]">
+
+                    @switch (tab) {
+
+                    @case ('one') {
+                    <div>
+                        <ul class="list-disc pl-5">
+                            <li>Lorem item</li>
+                            <li>Lorem item</li>
+                            <li>Lorem item</li>
+                        </ul>
+
+                        
+                    </div>
+                    }
+
+                    @case ('two') {
+                    <div>
+                        <h4 class="font-semibold mb-2">Lorem</h4>
+
+                        <p>Lorem ipsum dolor sit amet.</p>
+
+                        
+                    </div>
+                    }
+
+                    @case ('three') {
+                    <div>
+                        <p>Lorem content 3</p>
+
+                        <ul class="list-disc pl-5 mt-3">
+                            <li>Lorem</li>
+                            <li>Lorem</li>
+                        </ul>
+                    </div>
+                    }
+
+                    }
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- RIGHT -->
+        <div class="flex items-center justify-center">
+
+            <form class="space-y-4 w-full max-w-md shadow-lg px-8 py-10 rounded-xl bg-white">
+
+                <h3 class="text-xl font-semibold">
+                    Lorem
+                </h3>
+
+                <p class="text-gray-600 text-sm">
+                    Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor.
+                </p>
+
+                <input type="text" placeholder="Lorem"
+                    class="w-full rounded-md py-3 px-4 bg-slate-100 border border-gray-200" />
+
+                <input type="email" placeholder="Lorem"
+                    class="w-full rounded-md py-3 px-4 bg-slate-100 border border-gray-200" />
+
+                <input type="text" placeholder="Lorem"
+                    class="w-full rounded-md py-3 px-4 bg-slate-100 border border-gray-200" />
+
+                <textarea rows="4" placeholder="Lorem"
+                    class="w-full rounded-md px-4 pt-3 bg-slate-100 border border-gray-200"></textarea>
+
+                <button class="text-white bg-slate-900 hover:bg-slate-800 rounded-md px-4 py-3 w-full">
+                    Lorem Lorem
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
